@@ -7,6 +7,8 @@
 [![Version](https://img.shields.io/badge/version-0.2.0-blue)](custom_components/phone_notifications_logger/manifest.json)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+[![Buy me a coffee](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 🇮🇹 [Leggi in italiano](README.it.md)
 
 A Home Assistant custom component that listens to the notification sensor exposed by the
