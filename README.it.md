@@ -3,7 +3,7 @@
 **Storico persistente delle notifiche Android per Home Assistant, con una card Lovelace per sfogliarlo.**
 
 [![Piattaforma](https://img.shields.io/badge/piattaforma-Home%20Assistant-41BDF5)](https://www.home-assistant.io/)
-[![HACS](https://img.shields.io/badge/HACS-custom-orange)](https://hacs.xyz/)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Marketplace-custom%20repository-41BDF5)](https://www.home-assistant.io/)
 [![Versione](https://img.shields.io/badge/versione-0.2.1-blue)](custom_components/phone_notifications_logger/manifest.json)
 [![Licenza](https://img.shields.io/badge/licenza-MIT-green)](LICENSE)
 
@@ -52,10 +52,14 @@ permette di scorrere le notifiche recenti direttamente in dashboard.
 
 ## Installazione
 
-### Con HACS (consigliato)
+### Dal Marketplace di Home Assistant (consigliato)
 
-1. Aggiungi questo repository a HACS come repository di **Integrazioni** personalizzato
-2. Installa **Phone Notifications Logger** e riavvia Home Assistant
+1. Apri **Impostazioni → Marketplace**.
+2. Scegli **Add from link** in alto a destra.
+3. Incolla `https://github.com/iAlias/PhoneNotification` e premi **Add** (tipo **Integration**, se richiesto).
+4. Apri **Phone Notifications Logger**, premi **Installa** e riavvia se richiesto.
+
+Con Home Assistant 2026.10 o precedenti si usa HACS: **Repository personalizzati**, categoria **Integration**.
 
 ### Manuale
 

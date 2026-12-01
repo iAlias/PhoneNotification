@@ -3,7 +3,7 @@
 **Persistent Android notification history for Home Assistant, with a Lovelace card to browse it.**
 
 [![Platform](https://img.shields.io/badge/platform-Home%20Assistant-41BDF5)](https://www.home-assistant.io/)
-[![HACS](https://img.shields.io/badge/HACS-custom-orange)](https://hacs.xyz/)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Marketplace-custom%20repository-41BDF5)](https://www.home-assistant.io/)
 [![Version](https://img.shields.io/badge/version-0.2.1-blue)](custom_components/phone_notifications_logger/manifest.json)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -51,10 +51,14 @@ you browse recent notifications straight from your dashboard.
 
 ## Installation
 
-### Via HACS (recommended)
+### From the Home Assistant Marketplace (recommended)
 
-1. Add this repository to HACS as a custom **Integration** repository
-2. Install **Phone Notifications Logger** and restart Home Assistant
+1. Open **Settings → Marketplace**.
+2. Select **Add from link** in the upper-right corner.
+3. Paste `https://github.com/iAlias/PhoneNotification` and select **Add** (type **Integration**, if asked).
+4. Open **Phone Notifications Logger**, select **Install** and restart if asked.
+
+On Home Assistant 2026.10 or older, use HACS instead: **Custom repositories**, category **Integration**.
 
 ### Manual
 
