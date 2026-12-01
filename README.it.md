@@ -4,7 +4,7 @@
 
 [![Piattaforma](https://img.shields.io/badge/piattaforma-Home%20Assistant-41BDF5)](https://www.home-assistant.io/)
 [![HACS](https://img.shields.io/badge/HACS-custom-orange)](https://hacs.xyz/)
-[![Versione](https://img.shields.io/badge/versione-0.2.0-blue)](custom_components/phone_notifications_logger/manifest.json)
+[![Versione](https://img.shields.io/badge/versione-0.2.1-blue)](custom_components/phone_notifications_logger/manifest.json)
 [![Licenza](https://img.shields.io/badge/licenza-MIT-green)](LICENSE)
 
 [![Offrimi un caffè](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
